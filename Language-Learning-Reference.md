@@ -624,7 +624,7 @@ Stress (which syllable is emphasized in words) and intonation (pitch patterns in
 - **English**: Stress is phonemic (relevant for meaning): "PREsent" (noun/adjective) vs. "preSENT" (verb)
 - **Spanish**: Stress varies but is less phonemic; marked with accents
 - **French**: Less variable stress; typically on final syllable
-- **Tonal Languages** (Mandarin, Cantonese, Yoruba): Pitch changes meaning; "ma" with different tones means mother, hemp, horse, scold
+- **Tonal Languages** (Mandarin, Cantonese, Yoruba): Pitch changes meaning; in Mandarin, "ma" with different tones means mother, hemp, horse, scold; in Cantonese, "si" with its six tones means poem (si1), history (si2), try (si3), time (si4), market (si5), matter (si6)
 
 ---
 
@@ -1225,17 +1225,19 @@ Language learning difficulty varies by the relationship between target and nativ
 - Use frequency approach: High-frequency words cover significant communication
 - Find language communities: Slavic language communities provide authentic input and speakers
 
-#### Asian Languages (Mandarin, Japanese, Korean)
+#### Asian Languages (Mandarin, Cantonese, Japanese, Korean)
 
 **Challenges**:
 - Completely different writing systems: Chinese characters (logographic), Japanese (three systems: Hiragana, Katakana, Kanji), Korean (Hangul—phonetic but unique)
-- Tonal systems (Mandarin and Cantonese have 4-6 tones where tone changes meaning)
+- Tonal systems where tone changes meaning: Mandarin has 4 tones plus a neutral tone; Cantonese has 6 contrastive tones (traditionally counted as 9, because syllables ending in -p, -t, -k were treated as separate "entering" tones)
+- Cantonese adds a register split: spoken Cantonese (口語) differs in grammar and vocabulary from standard written Chinese (書面語), which Hong Kong speakers read aloud with Cantonese pronunciation
 - Grammar structures unfamiliar to English speakers
 - Limited English cognates
 
 **Strategies**:
 - **Writing System**: Invest adequate time in learning writing system. Hangul can be learned in hours; Japanese syllabaries in days; Chinese characters accumulate gradually
 - **Tones**: For tonal languages, use software with tone recognition. Extensive listening develops tone perception
+- **Cantonese**: Learn with Jyutping and tone numbers, traditional characters (Hong Kong default), and Cantonese-specific resources rather than Mandarin ones; the langtutor skills' `references/cantonese.md` has the full Cantonese mode guidance
 - **Language Exchange**: Find native speakers to check pronunciation and provide authentic input
 - **Technology**: Use apps with character recognition (drawing characters to look them up) and pronunciation feedback
 - **Frequency**: Prioritize high-frequency characters/words for quick communicative progress
