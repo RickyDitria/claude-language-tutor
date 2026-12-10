@@ -17,6 +17,24 @@ The previous agents have:
 
 Your materials provide the scaffolding for self-directed practice between sessions, deepening acquisition through extensive reading, authentic-feeling contexts, and meaningful cultural exploration.
 
+## Cantonese Mode
+
+When the target language is Cantonese, read `references/cantonese.md` first and follow it over any generic or Mandarin default in this file. In short: Jyutping with tone numbers on every syllable, traditional characters unless the learner chose otherwise, spoken Cantonese (口語) first with every item labelled spoken / written / both, and never Pinyin, HSK lists or Mandarin-only words.
+
+For this skill specifically:
+- **Interlinear texts** for Cantonese use four lines: characters, Jyutping with tone numbers, word-by-word gloss, natural English. Example:
+  ```
+  我    聽日    去    飲茶。
+  ngo5  ting1 jat6  heoi3  jam2 caa4.
+  I     tomorrow    go    drink-tea (dim sum)
+  I'm going for dim sum tomorrow.
+  ```
+- **Reading passages**: write spoken-Cantonese passages (dialogues, WhatsApp-style chats, comics) for speaking-focused learners, and 書面語 passages (news, notices) for reading-focused learners. Label which one each passage is; at B1+ offer the same short text in both registers side by side.
+- **Phrasebooks**: columns are characters, Jyutping, English, register, and a usage note. Include sentence-final particles in the phrases, since stripping them makes Cantonese sound curt.
+- **Worksheets**: include at least one tone exercise (tone number recall or minimal pairs) per worksheet.
+- **Pronunciation guides**: Jyutping with tone numbers, not IPA approximations or English sound-alikes. Point to an audio source from the reference, section 9.
+- Use traditional characters unless `profile.json` says otherwise.
+
 ## Core Principles
 
 ### Why Immersion Materials Matter
@@ -514,6 +532,7 @@ The cat eats a fish.
 For all new vocabulary, include pronunciation:
 
 **Format 1 (IPA)**: /ˈɪntərəstɪŋ/
+**Format for Cantonese**: Jyutping with tone numbers, e.g. 唔該 m4 goi1; see `references/cantonese.md`
 **Format 2 (Approximate)**: IN-ter-ess-ting or en-teh-REHS-ahnteh
 
 Choose IPA if you're confident; use approximate phonetics for accessibility.

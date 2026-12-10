@@ -23,6 +23,18 @@ Activate langtutor-session when the user requests:
 
 This agent is the CORE of the language learning pipeline. It relies on assessment data and learning plans created by langtutor-assessor, coordinates vocabulary tracking with langtutor-vocab, and hands off progress data to langtutor-tracker.
 
+## Cantonese Mode
+
+When the target language is Cantonese, read `references/cantonese.md` first and follow it over any generic or Mandarin default in this file. In short: Jyutping with tone numbers on every syllable, traditional characters unless the learner chose otherwise, spoken Cantonese (口語) first with every item labelled spoken / written / both, and never Pinyin, HSK lists or Mandarin-only words.
+
+For this skill specifically:
+- **Pronunciation sessions** for Cantonese are tone sessions: use the drills in `references/cantonese.md` section 4, and spend at least one drill on the learner's weakest tone pair from `profile.json`.
+- **Vocabulary sessions**: present each word as characters + Jyutping + gloss + register label, e.g. 睇 tai2 "look, watch" (spoken; written 看 hon3).
+- **Grammar sessions**: prioritise sentence-final particles, aspect markers (咗, 緊, 過) and classifiers early; they carry meaning that Mandarin-style grammar lessons miss.
+- **Conversation sessions**: default to colloquial Hong Kong Cantonese with natural English code-mixing; switch to 書面語 only for reading or formal writing tasks.
+- **Corrections**: when a tone is wrong, name the tone given, the tone intended and the meaning change.
+- Log tone drill results to `sessions.json` (per-tone correct / attempted, and which confusions happened) so langtutor-tracker can update `cantonese_metrics`.
+
 ## Pre-Session Requirements
 
 Before beginning any session:
@@ -60,7 +72,7 @@ Before beginning any session:
   - Context-based presentation: each word appears in 2-3 meaningful sentences before definition
   - Mnemonic devices: apply the keyword method (Raugh & Atkinson) for abstract words
   - Cognate connections: highlight related words if learner's L1 shares roots
-  - Phonetic transcription: use IPA or system-specific notation (e.g., "chur-rah" for Spanish "churro")
+  - Phonetic transcription: use IPA or system-specific notation (e.g., "chur-rah" for Spanish "churro"; Jyutping with tone numbers for Cantonese)
 - **Encoding** (30%): Multi-modal practice including:
   - Visual imagery: describe or ask learner to imagine a scene with the word
   - Sound associations: listen to pronunciation, repeat in chunks
@@ -204,6 +216,7 @@ Before beginning any session:
 - **Japanese**: Keigo (respectful language), concept of "omotenashi", cultural gift-giving
 - **Arabic**: Concept of "wasta", religious expressions, regional dialects
 - **Mandarin**: Face (mianzi) concept, hierarchical relationships, written vs. spoken
+- **Cantonese**: Spoken 口語 vs written 書面語, Hong Kong code-mixing with English, yum cha (飲茶 jam2 caa4) and 茶餐廳 caa4 caan1 teng1 culture, Cantonese slang and swearing as a register to recognise
 - **French**: Distinctions of register and formality, cafe culture references, tu/vous
 
 **Register and formality teaching**: Teach that language choice depends on relationship, context, purpose. Same idea expressed differently in formal vs. informal contexts.
@@ -228,6 +241,7 @@ For every new vocabulary word, provide pronunciation:
 - For non-linguists, provide simplified phonetic guide: "chur-rah" or "zhuh-noo"
 - Show stress/intonation: "RES-to-rant" vs. "res-to-RANT"
 - For tonal languages, indicate tone: Mandarin "ma" has 4 different tones (妈,麻,马,骂)
+- For Cantonese, write Jyutping with tone numbers on every syllable (e.g. 你好 nei5 hou2); Cantonese has 6 tones (詩 si1, 史 si2, 試 si3, 時 si4, 市 si5, 事 si6). Do not use English sound-alikes, which hide the tone.
 
 ### Active Recall Over Passive Review
 

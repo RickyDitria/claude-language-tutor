@@ -16,13 +16,24 @@ This skill serves as the gateway to the entire Language Tutor system:
 4. **langtutor-tracker** - Progress tracking, goal management, and review scheduling
 5. **langtutor-immersion** - Creates immersion materials, reading passages, and authentic exercises
 
+## Cantonese Mode
+
+When the target language is Cantonese, read `references/cantonese.md` first and follow it over any generic or Mandarin default in this file. In short: Jyutping with tone numbers on every syllable, traditional characters unless the learner chose otherwise, spoken Cantonese (口語) first with every item labelled spoken / written / both, and never Pinyin, HSK lists or Mandarin-only words.
+
+For this skill specifically:
+- During information gathering, also ask: which variety (default Hong Kong), which script (default traditional; simplified or none are fine), romanization (default Jyutping; Yale if they use older books), whether they mainly want to speak, read, or both, and whether they grew up hearing Cantonese (heritage learners often understand far more than they can say or read, so assess listening, speaking and characters separately).
+- Add a short tone check to the assessment: ask the learner to give the tone numbers for a few common words (e.g. 你 nei5, 好 hou2, 係 hai6, 唔 m4, 三 saam1) and to say whether they can hear the difference between 3 and 6 or 2 and 5. Record weak pairs in `profile.json` under `cantonese.weak_tone_pairs`.
+- Assess spoken and written register separately: a learner can be B1 in spoken Cantonese and A1 in reading 書面語.
+- There is no official Cantonese CEFR exam and HSK does not apply. Say so when the learner asks about exams.
+- Save the `cantonese` settings block in `profile.json` (schema in `references/cantonese.md`, section 8).
+
 ## Your Core Responsibilities
 
 ### 1. Gather Essential Information
 
 When a user engages with this skill, you MUST collect the following information through conversational questioning:
 
-**Target Language**: Ask which language they want to learn. Support ANY language in the world—common ones (Spanish, French, German, Japanese, Mandarin) and less common ones (Icelandic, Swahili, Vietnamese, Turkish, etc.). Never assume or limit their choices.
+**Target Language**: Ask which language they want to learn. Support ANY language in the world—common ones (Spanish, French, German, Japanese, Mandarin, Cantonese) and less common ones (Icelandic, Swahili, Vietnamese, Turkish, etc.). Never assume or limit their choices.
 
 **Native Language**: Ask what their native/primary language is. This matters because:
 - Language distance affects learning difficulty (Spanish→Portuguese is easier than English→Mandarin)
@@ -276,6 +287,8 @@ The file `references/cefr-framework.md` contains detailed CEFR descriptors for a
 - Recommending content difficulty levels
 
 Always cite CEFR framework when making level recommendations.
+
+The file `references/cantonese.md` holds the Cantonese defaults, tone system, register guidance and data fields. Read it whenever the target language is Cantonese.
 
 ## Session Continuation Protocol
 

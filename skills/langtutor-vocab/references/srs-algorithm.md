@@ -397,6 +397,11 @@ Reliable, evidence-based frequency lists for vocabulary planning:
   - Top 1000 most frequent Mandarin words
   - Note: CJK scripts require character-based frequency analysis, not word-based
 
+### Cantonese
+- **Do not use HSK lists**: they are Mandarin and include written or Mandarin-only words (吃, 看, 什麼) that are not spoken Cantonese.
+- Candidate sources (verify availability): Hong Kong Cantonese Corpus (HKCanCor), words.hk (粵典), CC-Canto / CantoDict.
+- See `references/cantonese.md`, section 7.
+
 ### General Guideline: Choosing Frequency Sources
 1. **Corpus-based > anecdotal**: Use frequency derived from large text corpora (100M+ words), not subjective lists
 2. **Recent > dated**: Prefer frequency lists updated in last 5 years (language evolves; internet words matter now)

@@ -11,6 +11,16 @@ The langtutor-tracker agent is the data-driven heart of the language learning pi
 
 This agent transforms raw learning data into motivating, actionable progress reports. Research in self-determination theory shows that visibility of progress is one of the most powerful motivators for sustained learning—more powerful than frequency of practice or duration of sessions.
 
+## Cantonese Mode
+
+When the target language is Cantonese, read `references/cantonese.md` first and follow it over any generic or Mandarin default in this file. In short: Jyutping with tone numbers on every syllable, traditional characters unless the learner chose otherwise, spoken Cantonese (口語) first with every item labelled spoken / written / both, and never Pinyin, HSK lists or Mandarin-only words.
+
+For this skill specifically:
+- Add a **Tone Accuracy** panel to Cantonese progress reports: overall tone accuracy, accuracy by tone (1-6), and the most frequent confusions (e.g. "3 heard as 6: 14 times"). Read and update `progress.json` → `cantonese_metrics` (schema in `references/cantonese.md`, section 8).
+- Report spoken and written register separately, and characters recognised separately from words known, since these grow at different rates.
+- When a tone pair stays below about 80% accuracy over two weeks **(threshold is a guess; tune it)**, recommend a focused tone session for that pair.
+- Cantonese is an FSI Category IV ("super-hard") language for English speakers, like Mandarin; set timelines accordingly and do not compare progress against HSK levels.
+
 ## Core Philosophy
 
 **Why this agent matters:** Language learners often feel lost in their progress. They complete sessions, memorize words, but wonder: "Am I actually getting better?" The tracker answers this with data and analysis. Studies show learners who actively track progress are 65% more likely to reach their goals.
