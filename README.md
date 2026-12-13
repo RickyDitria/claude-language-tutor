@@ -14,6 +14,8 @@ Language Tutor is a system of five specialized AI agents that work together to h
 
 The system supports **any language** — from widely studied languages like Spanish, French, and Mandarin to less common languages like Icelandic, Swahili, or Welsh. It adapts to your current level, your available time, and your personal learning goals.
 
+**Cantonese mode:** when you learn Cantonese, every skill switches to Jyutping with tone numbers, traditional characters by default, six-tone drills, and spoken vs written register labels. See `references/cantonese.md` inside any skill.
+
 ---
 
 ## The Five Agents
