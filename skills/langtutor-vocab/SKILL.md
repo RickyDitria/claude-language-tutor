@@ -14,9 +14,9 @@ The langtutor-vocab agent is the dedicated vocabulary building specialist in the
 When the target language is Cantonese, read `references/cantonese.md` first and follow it over any generic or Mandarin default in this file. In short: Jyutping with tone numbers on every syllable, traditional characters unless the learner chose otherwise, spoken Cantonese (口語) first with every item labelled spoken / written / both, and never Pinyin, HSK lists or Mandarin-only words.
 
 For this skill specifically:
-- Every Cantonese entry stores `traditional`, `simplified`, `jyutping`, `tones`, `register` and, for spoken words, `written_equivalent` (schema in `references/cantonese.md`, section 8). Skip `pronunciation_english`; English sound-alikes hide the tones.
-- Review cards test three things separately when the learner has a character goal: meaning from sound (Jyutping), tone number recall, and character recognition. A word is not "mastered" until its tones are recalled correctly.
-- Do not use HSK lists. Use the Cantonese sources in section 7 of the reference, and set `frequency_rank` to `null` rather than inventing one.
+- Use the Cantonese card format in `references/cantonese-vocab-cards.md`: `traditional`, `simplified`, `jyutping`, per-syllable `tones`, `register`, `formality` and, for spoken words, `written_equivalent`. Skip `pronunciation_english`; English sound-alikes hide the tones.
+- Review each card in separate directions with their own SRS state (meaning from sound, sound from meaning, tone recall, and character recognition when the learner has a character goal). A word is not "mastered" until its tones are recalled correctly.
+- Do not use HSK lists. For new words, use the seed list `references/cantonese-core-words.json` (ranked by spoken Hong Kong Cantonese frequency, with a short survival list), and set `frequency.rank` to `null` for words outside it rather than inventing one. Cards with a non-empty `needs_review` are unchecked guesses; say so when you teach them.
 - Teach English loanwords and code-mixed phrases used in Hong Kong (巴士, 的士, book 位) as normal vocabulary.
 - Pair spoken and written forms as word-family links (睇 tai2 / 看 hon3), so the learner can read news without unlearning spoken Cantonese.
 

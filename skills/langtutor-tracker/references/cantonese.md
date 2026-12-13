@@ -117,7 +117,8 @@ Prioritise these in grammar sessions and reference sheets:
 ## 7. Vocabulary and frequency sources
 
 - Do **not** use HSK lists for Cantonese. They are Mandarin and will teach written or Mandarin-only words (吃, 看, 什麼) as if they were spoken Cantonese.
-- Candidate frequency sources **(verify availability)**: the Hong Kong Cantonese Corpus (HKCanCor); words.hk (粵典) and its frequency tags; CC-Canto / CantoDict word lists. When no list is available, rank by everyday usefulness in Hong Kong and mark `frequency_rank` as `null` with a note, rather than inventing a number.
+- Seed list: `langtutor-vocab/references/cantonese-core-words.json` ranks 315 core words by frequency in the Hong Kong Cantonese Corpus (HKCanCor), plus 29 survival words. Its glosses are first-pass and flagged where unsure; see `cantonese-vocab-cards.md` in the same folder.
+- Other candidate frequency sources **(verify availability)**: the Hong Kong Cantonese Corpus (HKCanCor); words.hk (粵典) and its frequency tags; CC-Canto / CantoDict word lists. When no list is available, rank by everyday usefulness in Hong Kong and mark `frequency_rank` as `null` with a note, rather than inventing a number.
 - Hong Kong Cantonese uses many English loans and code-mixing: 巴士 baa1 si2 "bus", 的士 dik1 si2 "taxi", 士多 si6 do1 "corner shop", "OK", "check", "book 位" (reserve a table). Teach these as normal vocabulary; they are not errors.
 - Character learning: track characters separately from words. A learner may know 睇 tai2 by sound long before they recognise it in print.
 
@@ -135,14 +136,16 @@ Add to `profile.json`:
 }
 ```
 
-Add to each `vocab.json` entry (keep `ipa` optional; drop `pronunciation_english` for Cantonese, since English sound-alikes hide the tones):
+Add to each `vocab.json` entry (keep `ipa` optional; drop `pronunciation_english` for Cantonese, since English sound-alikes hide the tones). The full card format, including per-syllable tones and per-direction review state, is in `langtutor-vocab/references/cantonese-vocab-cards.md`:
 ```json
 "traditional": "睇",
 "simplified": "睇",
 "jyutping": "tai2",
 "tones": [2],
+"tone_pattern": "2",
 "register": "spoken",
-"written_equivalent": "看 hon3",
+"formality": "neutral",
+"written_equivalent": [{"traditional": "看", "simplified": "看", "jyutping": "hon3"}],
 "char_known": false
 ```
 

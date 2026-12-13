@@ -1,0 +1,347 @@
+# Cantonese core words: quick-browse view of cantonese-core-words.json (the JSON is the source of truth).
+# Columns: rank, traditional, simplified, jyutping, tones, pos, meaning, register, written equivalent, list, needs_review
+rank	traditional	simplified	jyutping	tones	pos	meaning_english	register	written_equivalent	list	needs_review
+1	係	系	hai6	6	verb	to be; yes (as an answer)	spoken	是 si6	core	
+2	啊	啊	aa3	3	particle	softens a statement or question; marks a list	spoken		core	
+3	我	我	ngo5	5	pronoun	I; me	both		core	
+4	噉	噉	gam2	2	conjunction	so; then; like this	spoken	這樣 ze5joeng6	core	
+5	呢	呢	ne1	1	particle	question particle for follow-up or 'what about...?' questions	spoken		core	
+6	你	你	nei5	5	pronoun	you (singular)	both		core	
+7	喇	喇	laa3	3	particle	marks a change or new situation; 'now'	spoken	了 liu5	core	characters
+8	佢	佢	keoi5	5	pronoun	he; she; it; him; her	spoken	他 taa1 / 她 taa1	core	
+9	都	都	dou1	1	adverb	also; too; all; still	both		core	
+10	㗎	㗎	gaa3	3	particle	asserts a fact ('you know'); with gaa4 asks in surprise	spoken		core	characters
+11	唔	唔	m4	4	adverb	not	spoken	不 bat1	core	
+12	好	好	hou2	2	adverb	very; good	both		core	
+13	就	就	zau6	6	adverb	then; right away; just	both		core	
+14	即係	即系	zik1hai6	1-6	conjunction	that is; I mean; in other words	spoken	即是 zik1si6	core	
+15	嘅	嘅	ge3	3	particle	possessive or modifier marker ('s, of); asserts a statement	spoken	的 dik1	core	
+16	個	个	go3	3	measure word	general measure word for people and many things	both		core	
+17	囉	啰	lo1	1	particle	'obviously'; states something as plain or resigned	spoken		core	characters
+18	啲	啲	di1	1	measure word	some; a bit; plural classifier	spoken	些 se1	core	
+19	有	有	jau5	5	verb	to have; there is	both		core	
+20	一	一	jat1	1	number	one	both		core	
+21	唔係	唔系	m4hai6	4-6	verb	is not; no; otherwise	spoken	不是 bat1si6	core	
+22	喎	喎	wo3	3	particle	reports something heard, or notes something surprising	spoken		core	
+23	又	又	jau6	6	adverb	again; also; both...and	both		core	
+24	話	话	waa6	6	verb	to say; to tell	spoken	說 syut3	core	
+25	到	到	dou3	3	verb	to arrive; to; until; (result) manage to	both		core	
+26	咗	咗	zo2	2	aspect marker	completed action (past)	spoken	了 liu5	core	
+27	會	会	wui5	5	auxiliary	will; would; likely to	both		core	
+28	嗰啲	嗰啲	go2di1	2-1	pronoun	those	spoken	那些 naa5se1	core	
+29	去	去	heoi3	3	verb	to go	both		core	
+30	但係	但系	daan6hai6	6-6	conjunction	but	spoken	但是 daan6si6	core	
+31	冇	冇	mou5	5	verb	not have; there isn't; didn't	spoken	沒有 mut6jau5	core	
+32	人	人	jan4	4	noun	person; people	both		core	
+33	噉樣	噉样	gam2joeng2	2-2	conjunction	like this; in this way; so	spoken	這樣 ze5joeng6	core	
+34	幾	几	gei2	2	adverb	quite; how (much); a few	spoken		core	
+35	嗎	吗	maa3	3	particle	yes-no question particle	both		core	
+36	覺得	觉得	gok3dak1	3-1	verb	to feel; to think (an opinion)	both		core	
+37	乜嘢	乜嘢	mat1je5	1-5	question word	what	spoken	甚麼 sam6mo1	core	
+38	吖	吖	aa1	1	particle	friendly request or suggestion; also asks	spoken		core	
+39	要	要	jiu3	3	auxiliary	to want; must; to need	both		core	
+40	講	讲	gong2	2	verb	to speak; to say; to tell	spoken	說 syut3	core	
+41	做	做	zou6	6	verb	to do; to make; to work as	both		core	
+42	真係	真系	zan1hai6	1-6	adverb	really; truly	spoken	真是 zan1si6	core	
+43	嘢	嘢	je5	5	noun	thing; stuff; matter	spoken	東西 dung1sai1	core	
+44	知	知	zi1	1	verb	to know	both	知道 zi1dou3	core	
+45	睇	睇	tai2	2	verb	to look; to watch; to read	spoken	看 hon3	core	
+46	得	得	dak1	1	particle	can; OK; links verb to its result or degree	both		core	
+47	來	来	lai4	4	verb	to come	spoken	來 loi4	core	characters
+48	俾	俾	bei2	2	verb	to give; to let; by (passive)	spoken	給 kap1	core	characters
+49	喺	喺	hai2	2	preposition	at; in; to be located	spoken	在 zoi6	core	
+50	咁	咁	gam3	3	adverb	so; such (degree)	spoken	這麼 ze5mo1	core	
+51	其實	其实	kei4sat6	4-6	adverb	actually; in fact	both		core	
+52	嘞	嘞	laak3	3	particle	marks a definite change or completion	spoken		core	
+53	嗰	嗰	go2	2	pronoun	that	spoken	那 naa5	core	
+54	下	下	haa5	5	measure word	a bit; once (after a verb)	spoken		core	
+55	我哋	我哋	ngo5dei6	5-6	pronoun	we; us	spoken	我們 ngo5mun4	core	
+56	呀	呀	aa4	4	particle	question particle; checks or shows surprise	spoken		core	characters
+57	咪	咪	mai6	6	adverb	then (obviously); isn't it...; don't	spoken		core	
+58	而家	而家	ji4gaa1	4-1	time word	now	spoken	現在 jin6zoi6	core	
+59	過	过	gwo3	3	aspect marker	have ever done; to pass; than	both		core	
+60	嗰個	嗰个	go2go3	2-3	pronoun	that one	spoken	那個 naa5go3	core	
+61	呢個	呢个	ni1go3	1-3	pronoun	this one	spoken	這個 ze5go3	core	
+62	因為	因为	jan1wai6	1-6	conjunction	because	both		core	
+63	返	返	faan1	1	verb	to return; to go back to	spoken	回 wui4	core	
+64	諗	谂	nam2	2	verb	to think	spoken	想 soeng2	core	
+65	跟住	跟住	gan1zyu6	1-6	conjunction	then; next; afterwards	spoken	接着 zip3zoek6	core	
+66	可以	可以	ho2ji5	2-5	auxiliary	can; may	both		core	
+67	如果	如果	jyu4gwo2	4-2	conjunction	if	both		core	
+68	多	多	do1	1	adjective	many; much; more	both		core	
+69	點	点	dim2	2	question word	how; what way	spoken	怎樣 zam2joeng6	core	
+70	好似	好似	hou2ci5	2-5	verb	to seem; to be like	spoken	好像 hou2zoeng6	core	
+71	買	买	maai5	5	verb	to buy	both		core	
+72	自己	自己	zi6gei2	6-2	pronoun	oneself	both		core	
+73	同	同	tung4	4	preposition	with; and; for (someone)	spoken	和 wo4 / 跟 gan1	core	
+74	同埋	同埋	tung4maai4	4-4	conjunction	and; together with	spoken	和 wo4	core	
+75	佢哋	佢哋	keoi5dei6	5-6	pronoun	they; them	spoken	他們 taa1mun4	core	
+76	咩	咩	me1	1	question word	what; (particle) really?	spoken	甚麼 sam6mo1	core	
+77	呢	呢	ni1	1	pronoun	this	spoken	這 ze5	core	
+78	先	先	sin1	1	adverb	first; only then	both		core	
+79	住	住	zyu6	6	aspect marker	continuing state; (verb) to live	both		core	
+80	啫	啫	ze1	1	particle	'only, just'; plays something down	spoken		core	
+81	好多	好多	hou2do1	2-1	number	a lot; many	spoken	很多 han2do1	core	
+82	可能	可能	ho2nang4	2-4	auxiliary	maybe; possibly	both		core	
+83	晒	晒	saai3	3	particle	all; completely (after a verb)	spoken		core	
+84	想	想	soeng2	2	auxiliary	to want to; would like	both		core	
+85	所以	所以	so2ji5	2-5	conjunction	so; therefore	both		core	
+86	搵	搵	wan2	2	verb	to look for; to find	spoken	找 zaau2	core	
+87	譬如	譬如	pei3jyu4	3-4	conjunction	for example	both		core	
+88	兩	两	loeng5	5	number	two (with a measure word)	both		core	
+89	重	重	zung6	6	adverb	still; also; even more	spoken	還 waan4	core	characters
+90	隻	只	zek3	3	measure word	for animals, some objects, one of a pair	both		core	
+91	不過	不过	bat1gwo3	1-3	conjunction	but; however	both		core	
+92	蚊	蚊	man1	1	measure word	dollar (money)	spoken	元 jyun4	core	
+93	已經	已经	ji5ging1	5-1	adverb	already	both		core	
+94	未	未	mei6	6	adverb	not yet	spoken	還沒 waan4mut6	core	
+95	最	最	zeoi3	3	adverb	most	both		core	
+96	食	食	sik6	6	verb	to eat	spoken	吃 hek3	core	
+97	嗰陣時	嗰阵时	go2zan6si4	2-6-4	time word	at that time; then	spoken	那時候 naa5si4hau6	core	
+98	點解	点解	dim2gaai2	2-2	question word	why	spoken	為甚麼 wai6sam6mo1	core	
+99	或者	或者	waak6ze2	6-2	conjunction	or; perhaps	both		core	
+100	乜	乜	mat1	1	question word	what	spoken	甚麼 sam6mo1	core	
+101	讀	读	duk6	6	verb	to study; to read aloud	both		core	
+102	年	年	nin4	4	noun	year	both		core	
+103	錢	钱	cin2	2	noun	money	both		core	
+104	見	见	gin3	3	verb	to see; to meet	both		core	
+105	應該	应该	jing1goi1	1-1	auxiliary	should; probably	both		core	
+106	聽	听	teng1	1	verb	to listen; to hear	both		core	
+107	大	大	daai6	6	adjective	big; old(er)	both		core	
+108	識	识	sik1	1	verb	to know how to; to know (a person)	spoken	會 wui5 / 認識 jing6sik1	core	
+109	呢啲	呢啲	ni1di1	1-1	pronoun	these	spoken	這些 ze5se1	core	
+110	埋	埋	maai4	4	particle	also; finish off; close to	spoken		core	
+111	成日	成日	seng4jat6	4-6	adverb	always; all the time	spoken	經常 ging1soeng4	core	
+112	有冇	有冇	jau5mou5	5-5	verb	is there?; did you?	spoken	有沒有 jau5mut6jau5	core	
+113	問	问	man6	6	verb	to ask	both		core	
+114	香港	香港	hoeng1gong2	1-2	noun	Hong Kong	both		core	
+115	鍾意	钟意	zung1ji3	1-3	verb	to like	spoken	喜歡 hei2fun1	core	characters
+116	間	间	gaan1	1	measure word	for buildings, rooms, shops, companies	both		core	
+117	咋	咋	zaa3	3	particle	only; that's all	spoken		core	
+118	日	日	jat6	6	noun	day	both		core	
+119	出來	出来	ceot1lai4	1-4	verb	to come out	spoken	出來 ceot1loi4	core	characters
+120	嗰度	嗰度	go2dou6	2-6	pronoun	there	spoken	那裏 naa5leoi5	core	
+121	次	次	ci3	3	measure word	time; occurrence	both		core	
+122	死	死	sei2	2	verb	to die; (intensifier) extremely	both		core	
+123	玩	玩	waan2	2	verb	to play; to have fun	both		core	
+124	喺度	喺度	hai2dou6	2-6	adverb	here; in the middle of doing	spoken	在 zoi6	core	
+125	邊個	边个	bin1go3	1-3	question word	who; which one	spoken	誰 seoi4	core	
+126	攞	攞	lo2	2	verb	to take; to get	spoken	拿 naa4	core	
+127	緊	紧	gan2	2	aspect marker	-ing; action in progress	spoken		core	characters
+128	唔使	唔使	m4sai2	4-2	auxiliary	no need to; don't have to	spoken	不用 bat1jung6	core	
+129	完	完	jyun4	4	verb	to finish; (after a verb) done	both		core	
+130	開	开	hoi1	1	verb	to open; to turn on; to start	both		core	
+131	叫	叫	giu3	3	verb	to call; to order; to ask (someone to)	both		core	
+132	用	用	jung6	6	verb	to use	both		core	
+133	出	出	ceot1	1	verb	to go out; to exit	both		core	
+134	時候	时候	si4hau6	4-6	noun	time; moment	both		core	
+135	邊	边	bin1	1	question word	which; where	spoken	哪 naa5	core	
+136	成	成	seng4	4	number	whole; nearly (an amount)	spoken		core	
+137	驚	惊	geng1	1	verb	to be afraid	spoken	怕 paa3	core	
+138	梗係	梗系	gang2hai6	2-6	adverb	of course	spoken	當然 dong1jin4	core	
+139	點樣	点样	dim2joeng2	2-2	question word	how	spoken	怎樣 zam2joeng6	core	
+140	張	张	zoeng1	1	measure word	for flat things: paper, tables, tickets	both		core	
+141	對	对	deoi3	3	preposition	towards; to; (measure) a pair	both		core	
+142	你哋	你哋	nei5dei6	5-6	pronoun	you (plural)	spoken	你們 nei5mun4	core	
+143	搞	搞	gaau2	2	verb	to do; to fiddle with; to sort out	spoken	弄 lung6	core	
+144	之後	之后	zi1hau6	1-6	time word	after; afterwards	both		core	
+145	三	三	saam1	1	number	three	both		core	
+146	飲	饮	jam2	2	verb	to drink	spoken	喝 hot3	core	
+147	再	再	zoi3	3	adverb	again; then	both		core	
+148	貴	贵	gwai3	3	adjective	expensive	both		core	
+149	有啲	有啲	jau5di1	5-1	adverb	a bit; somewhat; some	spoken	有些 jau5se1	core	
+150	公司	公司	gung1si1	1-1	noun	company; office	both		core	
+151	同學	同学	tung4hok6	4-6	noun	classmate; schoolmate	both		core	
+152	靚	靓	leng3	3	adjective	pretty; good-looking; good quality	spoken	漂亮 piu3loeng6	core	
+153	幫	帮	bong1	1	verb	to help	both		core	
+154	幾多	几多	gei2do1	2-1	question word	how many; how much	spoken	多少 do1siu2	core	
+155	十	十	sap6	6	number	ten	both		core	
+156	份	份	fan6	6	measure word	for jobs, newspapers, portions; share	both		core	
+157	啱	啱	ngaam1	1	adjective	right; correct; suitable	spoken	對 deoi3	core	jyutping
+158	一定	一定	jat1ding6	1-6	adverb	definitely; must	both		core	
+159	賣	卖	maai6	6	verb	to sell	both		core	
+160	一啲	一啲	jat1di1	1-1	number	a little; some	spoken	一些 jat1se1	core	
+161	定	定	ding6	6	conjunction	or (in questions)	spoken	還是 waan4si6	core	
+162	人哋	人哋	jan4dei6	4-6	pronoun	other people; others	spoken	別人 bit6jan4	core	
+163	快	快	faai3	3	adjective	fast; quick	both		core	
+164	條	条	tiu4	4	measure word	for long thin things: roads, fish, trousers	both		core	
+165	算	算	syun3	3	verb	to count; to consider; forget it (算啦)	both		core	
+166	返來	返来	faan1lai4	1-4	verb	to come back	spoken	回來 wui4loi4	core	characters
+167	屋企	屋企	uk1kei2	1-2	noun	home; family	spoken	家 gaa1	core	
+168	變	变	bin3	3	verb	to change; to become	both		core	
+169	月	月	jyut6	6	noun	month; moon	both		core	
+170	本	本	bun2	2	measure word	for books	both		core	
+171	唔好	唔好	m4hou2	4-2	auxiliary	don't; better not	spoken	不要 bat1jiu3	core	
+172	打	打	daa2	2	verb	to hit; to call (phone); to play (some games)	both		core	
+173	電話	电话	din6waa2	6-2	noun	telephone; phone call	both		core	
+174	夠	够	gau3	3	verb	enough	both		core	
+175	時間	时间	si4gaan3	4-3	noun	time	both		core	
+176	問題	问题	man6tai4	6-4	noun	problem; question	both		core	
+177	比較	比较	bei2gaau3	2-3	adverb	relatively; rather	both		core	
+178	鬼	鬼	gwai2	2	adverb	(intensifier) damn, really; ghost	spoken		core	
+179	行	行	haang4	4	verb	to walk	spoken	走 zau2	core	
+180	開心	开心	hoi1sam1	1-1	adjective	happy	both		core	
+181	添	添	tim1	1	particle	as well; even; (regret) on top of that	spoken		core	characters
+182	原來	原来	jyun4loi4	4-4	adverb	so it turns out; originally	both		core	
+183	另外	另外	ling6ngoi6	6-6	conjunction	besides; in addition; another	both		core	
+184	種	种	zung2	2	measure word	kind; type	both		core	
+185	請	请	ceng2	2	verb	to invite; to treat (pay for); to hire; please	both		core	
+186	走	走	zau2	2	verb	to leave; to run	both		core	
+187	工	工	gung1	1	noun	job; work	spoken	工作 gung1zok3	core	
+188	太	太	taai3	3	adverb	too (much)	both		core	
+189	機	机	gei1	1	noun	machine; device; plane	both		core	
+190	難	难	naan4	4	adjective	difficult	both		core	
+191	事	事	si6	6	noun	matter; thing (to do)	both		core	
+192	少少	少少	siu2siu2	2-2	number	a little bit	spoken	一點點 jat1dim2dim2	core	
+193	部	部	bou6	6	measure word	for machines, cars, phones, films	both		core	
+194	裏邊	里边	leoi5bin6	5-6	place word	inside	spoken	裏面 leoi5min6	core	
+195	淨係	净系	zing6hai6	6-6	adverb	only; just	spoken	只是 zi2si6	core	
+196	以前	以前	ji5cin4	5-4	time word	before; in the past	both		core	
+197	樣	样	joeng2	2	noun	appearance; looks	spoken	樣子 joeng6zi2	core	
+198	高	高	gou1	1	adjective	tall; high	both		core	
+199	平	平	peng4	4	adjective	cheap	spoken	便宜 pin4ji4	core	
+200	少	少	siu2	2	adjective	few; little; less	both		core	
+201	大家	大家	daai6gaa1	6-1	pronoun	everyone	both		core	
+202	呢樣	呢样	ni1joeng6	1-6	pronoun	this (thing)	spoken	這樣東西 ze5joeng6dung1sai1	core	
+203	班	班	baan1	1	measure word	class; group of people	both		core	
+204	寫	写	se2	2	verb	to write	both		core	
+205	仔	仔	zai2	2	noun	son; boy; (suffix) small, young	spoken	兒子 ji4zi2	core	
+206	收	收	sau1	1	verb	to receive; to collect; to put away	both		core	
+207	信	信	seon3	3	verb	to believe	both		core	
+208	整	整	zing2	2	verb	to make; to fix; to cook	spoken	做 zou6 / 修理 sau1lei5	core	
+209	亦都	亦都	jik6dou1	6-1	adverb	also	spoken	也 jaa5	core	
+210	其他	其他	kei4taa1	4-1	pronoun	other; others	both		core	
+211	計	计	gai3	3	verb	to calculate; to count	both		core	
+212	唔同	唔同	m4tung4	4-4	adjective	different	spoken	不同 bat1tung4	core	
+213	開始	开始	hoi1ci2	1-2	verb	to start; to begin	both		core	
+214	耐	耐	noi6	6	adjective	long (time)	spoken	久 gau2	core	
+215	試	试	si3	3	verb	to try	both		core	
+216	落去	落去	lok6heoi3	6-3	verb	to go down; to continue	spoken	下去 haa6heoi3	core	
+217	知道	知道	zi1dou3	1-3	verb	to know	both		core	
+218	辛苦	辛苦	san1fu2	1-2	adjective	tiring; hard; unwell	both		core	
+219	冇得	冇得	mou5dak1	5-1	auxiliary	no way to; can't	spoken		core	
+220	通常	通常	tung1soeng4	1-4	adverb	usually	both		core	
+221	有時	有时	jau5si4	5-4	adverb	sometimes	both		core	
+222	新	新	san1	1	adjective	new	both		core	
+223	起	起	hei2	2	verb	to rise; to build	both		core	
+224	第一	第一	dai6jat1	6-1	number	first	both		core	
+225	書	书	syu1	1	noun	book	both		core	
+226	車	车	ce1	1	noun	car; vehicle	both		core	
+227	唔記得	唔记得	m4gei3dak1	4-3-1	verb	to forget	spoken	忘記 mong4gei3	core	
+228	套	套	tou3	3	measure word	set; suit; (for films)	both		core	
+229	落	落	lok6	6	verb	to go down; to get off; to put in	spoken	下 haa6	core	
+230	四	四	sei3	3	number	four	both		core	
+231	差唔多	差唔多	caa1m4do1	1-4-1	adverb	almost; about the same	spoken	差不多 caa1bat1do1	core	
+232	一齊	一齐	jat1cai4	1-4	adverb	together	spoken	一起 jat1hei2	core	
+233	邊度	边度	bin1dou6	1-6	question word	where	spoken	哪裏 naa5leoi5	core	
+234	帶	帶	daai3	3	verb	to bring; to take (along)	both		core	
+235	學	学	hok6	6	verb	to learn	both		core	
+236	影	影	jing2	2	verb	to take (a photo); to film	spoken	拍 paak3	core	
+237	成	成	sing4	4	number	tenth (percentage)	both		core	
+238	正	正	zeng3	3	adjective	great; awesome; proper	spoken		core	
+239	叫做	叫做	giu3zou6	3-6	verb	to be called	both		core	
+240	細	细	sai3	3	adjective	small; young(er)	spoken	小 siu2	core	
+241	之前	之前	zi1cin4	1-4	time word	before	both		core	
+242	教	教	gaau3	3	verb	to teach	both		core	
+243	第二	第二	dai6ji6	6-6	number	second; another (other)	spoken		core	
+244	幾時	几时	gei2si4	2-4	question word	when	spoken	甚麼時候 sam6mo1si4hau6	core	
+245	地方	地方	dei6fong1	6-1	noun	place	both		core	
+246	犀利	犀利	sai1lei6	1-6	adjective	awesome; impressive; fierce	spoken	厲害 lai6hoi6	core	
+247	入	入	jap6	6	verb	to enter	both		core	
+248	學校	学校	hok6haau6	6-6	noun	school	both		core	
+249	放	放	fong3	3	verb	to put; to release; to finish (work/school)	both		core	
+250	慘	惨	caam2	2	adjective	miserable; terrible	both		core	
+251	旅行	旅行	leoi5hang4	5-4	verb	to travel	both		core	
+252	等	等	dang2	2	verb	to wait; to let	both		core	
+253	一係	一系	jat1hai6	1-6	conjunction	either; or else	spoken	要不 jiu3bat1	core	
+254	揀	拣	gaan2	2	verb	to choose	spoken	選 syun2	core	
+255	即刻	即刻	zik1haak1	1-1	adverb	immediately	spoken	立刻 laap6haak1	core	
+256	掂	掂	dim6	6	adjective	done; sorted; OK	spoken		core	
+257	使	使	sai2	2	verb	to need; to spend	spoken		core	
+258	根本	根本	gan1bun2	1-2	adverb	simply; at all	both		core	
+259	特別	特别	dak6bit6	6-6	adverb	especially; special	both		core	
+260	歲	岁	seoi3	3	measure word	years old	both		core	
+261	上	上	soeng5	5	verb	to go up; to get on	both		core	
+262	錯	错	co3	3	adjective	wrong	both		core	
+263	件	件	gin6	6	measure word	for clothes, matters	both		core	
+264	明	明	ming4	4	verb	to understand	spoken	明白 ming4baak6	core	
+265	分	分	fan1	1	measure word	minute; point; cent	both		core	
+266	頭先	头先	tau4sin1	4-1	time word	just now	spoken	剛才 gong1coi4	core	
+267	字	字	zi6	6	noun	character; word	both		core	
+268	大陸	大陆	daai6luk6	6-6	noun	mainland China	both		core	
+269	以為	以为	ji5wai4	5-4	verb	to think (wrongly); to assume	both		core	
+270	不如	不如	bat1jyu4	1-4	conjunction	how about; might as well	both		core	
+271	然之後	然之后	jin4zi1hau6	4-1-6	conjunction	and then	spoken	然後 jin4hau6	core	
+272	每	每	mui5	5	pronoun	every; each	both		core	
+273	禮拜	礼拜	lai5baai3	5-3	noun	week	spoken	星期 sing1kei4	core	
+274	五	五	ng5	5	number	five	both		core	
+275	衰	衰	seoi1	1	adjective	bad; unlucky; wicked	spoken		core	
+276	英文	英文	jing1man2	1-2	noun	English (language)	both		core	
+277	半	半	bun3	3	number	half	both		core	
+278	直程	直程	zik6cing4	6-4	adverb	simply; straight	spoken	簡直 gaan2zik6	core	
+279	生	生	saang1	1	verb	to give birth; to grow	both		core	
+280	賺	赚	zaan6	6	verb	to earn	both		core	
+281	樣	样	joeng6	6	measure word	kind; item	spoken		core	
+282	鐘	钟	zung1	1	noun	clock; hour; o'clock	both		core	
+283	繼續	继续	gai3zuk6	3-6	verb	to continue	both		core	
+284	有得	有得	jau5dak1	5-1	auxiliary	can; there's a chance to	spoken		core	
+285	坐	坐	co5	5	verb	to sit; to take (transport)	both		core	
+286	一樣	一样	jat1joeng6	1-6	adjective	the same	both		core	
+287	着	着	zoek3	3	verb	to wear	spoken	穿 cyun1	core	
+288	好睇	好睇	hou2tai2	2-2	adjective	good-looking; good to watch	spoken	好看 hou2hon3	core	
+289	六	六	luk6	6	number	six	both		core	
+290	全部	全部	cyun4bou6	4-6	adverb	all; entirely	both		core	
+291	返工	返工	faan1gung1	1-1	verb	to go to work	spoken	上班 soeng5baan1	core	
+292	緊要	紧要	gan2jiu3	2-3	adjective	important; serious	spoken	要緊 jiu3gan2	core	
+293	頭	头	tau4	4	noun	head	both		core	
+294	讀書	读书	duk6syu1	6-1	verb	to study (at school)	both		core	
+295	上	上	soeng6	6	place word	on; above; previous	both		core	
+296	先至	先至	sin1zi3	1-3	adverb	only then	spoken	才 coi4	core	
+297	出去	出去	ceot1heoi3	1-3	verb	to go out	both		core	
+298	傾	倾	king1	1	verb	to chat; to discuss	spoken	談 taam4	core	
+299	今日	今日	gam1jat6	1-6	time word	today	spoken	今天 gam1tin1	core	
+300	呢度	呢度	ni1dou6	1-6	pronoun	here	spoken	這裏 ze5leoi5	core	
+301	遠	远	jyun5	5	adjective	far	both		core	
+302	感覺	感觉	gam2gok3	2-3	noun	feeling	both		core	
+303	八	八	baat3	3	number	eight	both		core	
+304	早	早	zou2	2	adjective	early	both		core	
+305	實	实	sat6	6	adverb	surely; definitely	spoken	一定 jat1ding6	core	
+306	需要	需要	seoi1jiu3	1-3	auxiliary	to need	both		core	
+307	跟	跟	gan1	1	verb	to follow	both		core	
+308	由	由	jau4	4	preposition	from; by	both		core	
+309	換	换	wun6	6	verb	to change; to exchange	both		core	
+310	位	位	wai2	2	measure word	seat; (polite) for people	both		core	
+311	理由	理由	lei5jau4	5-4	noun	reason	both		core	
+312	爭	争	zaang1	1	verb	to owe; to lack; to argue	spoken	欠 him3	core	
+313	朋友	朋友	pang4jau5	4-5	noun	friend	both		core	
+314	七	七	cat1	1	number	seven	both		core	
+315	悶	闷	mun6	6	adjective	bored; boring	both		core	
+-	唔該	唔该	m4goi1	4-1	phrase	thank you (for a service); excuse me; please	spoken	謝謝 ze6ze6	survival	
+-	多謝	多谢	do1ze6	1-6	phrase	thank you (for a gift or favour)	both		survival	
+-	你好	你好	nei5hou2	5-2	phrase	hello	both		survival	
+-	早晨	早晨	zou2san4	2-4	phrase	good morning	spoken	早安 zou2on1	survival	
+-	拜拜	拜拜	baai1baai3	1-3	phrase	bye-bye	spoken	再見 zoi3gin3	survival	
+-	對唔住	对唔住	deoi3m4zyu6	3-4-6	phrase	sorry	spoken	對不起 deoi3bat1hei2	survival	
+-	唔緊要	唔紧要	m4gan2jiu3	4-2-3	phrase	never mind; it doesn't matter	spoken	不要緊 bat1jiu3gan2	survival	
+-	明白	明白	ming4baak6	4-6	verb	to understand	both		survival	
+-	食飯	食饭	sik6faan6	6-6	verb	to eat a meal; to have dinner	spoken	吃飯 hek3faan6	survival	
+-	飯	饭	faan6	6	noun	cooked rice; meal	both		survival	
+-	水	水	seoi2	2	noun	water	both		survival	
+-	茶	茶	caa4	4	noun	tea	both		survival	
+-	咖啡	咖啡	gaa3fe1	3-1	noun	coffee	both		survival	
+-	好食	好食	hou2sik6	2-6	adjective	tasty; delicious	spoken	好吃 hou2hek3	survival	
+-	今晚	今晚	gam1maan5	1-5	time word	tonight	both		survival	
+-	聽日	听日	ting1jat6	1-6	time word	tomorrow	spoken	明天 ming4tin1	survival	
+-	琴日	琴日	kam4jat6	4-6	time word	yesterday	spoken	昨天 zok3tin1	survival	characters
+-	起身	起身	hei2san1	2-1	verb	to get up	spoken	起床 hei2cong4	survival	
+-	瞓覺	瞓觉	fan3gaau3	3-3	verb	to sleep	spoken	睡覺 seoi6gaau3	survival	
+-	攰	攰	gui6	6	adjective	tired	spoken	累 leoi6	survival	
+-	街	街	gaai1	1	noun	street	both		survival	
+-	巴士	巴士	baa1si2	1-2	noun	bus	spoken	公共汽車 gung1gung6hei3ce1	survival	
+-	的士	的士	dik1si2	1-2	noun	taxi	spoken	計程車 gai3cing4ce1	survival	
+-	地鐵	地铁	dei6tit3	6-3	noun	MTR; underground railway	both		survival	
+-	老細	老细	lou5sai3	5-3	noun	boss	spoken	老闆 lou5baan2	survival	
+-	阿媽	阿妈	aa3maa1	3-1	noun	mum	spoken	母親 mou5can1	survival	
+-	阿爸	阿爸	aa3baa4	3-4	noun	dad	spoken	父親 fu6can1	survival	jyutping
+-	老公	老公	lou5gung1	5-1	noun	husband	spoken	丈夫 zoeng6fu1	survival	
+-	老婆	老婆	lou5po4	5-4	noun	wife	spoken	妻子 cai1zi2	survival	
